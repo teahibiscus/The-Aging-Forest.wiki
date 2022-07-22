@@ -1,1 +1,2 @@
-we love hte cc
+## Character
+The gameplay will be focused on Gardener Toucan, an old toucan living in the tree who grows plants. He is a hard worker and is very careful in his work. He cares about his town a lot, and that translates to when he is taking care of his plants. He may come off as intimidating and strict, but he is very caring. Many of his neighbors respect him and will often ask for his help, but they fear his
