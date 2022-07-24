@@ -1,1 +1,1 @@
-enemies adnsfa
+### There are no enemies or boss fights in [The Tree of Gardener Toucan].
