@@ -4,7 +4,7 @@
 
 ## Studio: TWO CANZ [logo of two cans with some toucans] 
 
-### Target platform: PC operating systems (bc web based duhh) 
+### Target platform: PC operating systems, such as Windows, Macintosh, and Linux
 
 ### Audience: 8 and up 
 
