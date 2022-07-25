@@ -10,3 +10,6 @@ The neighbors will give Gardener Toucan some tasks when he is nearby or talking 
 
 ### Gardening
 To garden, Gardener Toucan will need to collect seeds and place them in empty spaces in his garden, and water them periodically to grow them. Certain plants may need extra items, which Gardener Toucan will need to acquire by either looking around the Tree Town, completing tasks from neighbors or purchasing them with Razzberries. To pass time, Gardener Toucan will need to complete 4 tasks for the day before going to sleep, gardening not included. Each plant will have a different time they need to be watered, either at the beginning of the day, in between tasks, or at the end of the day. 
+
+## The Story
+After getting the backstory dialogue from each of the neighbors, Stan will have a screen that makes him reflect on all the information he received, prompting him to fly to a different tree to see if it is only their Tree Town dying slowly. 
