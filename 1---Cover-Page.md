@@ -1,5 +1,5 @@
 # The Aging Forest
-<img src="https://cdn.discordapp.com/attachments/999775861123330181/1000830453202288741/IMG_0081.png" width = 300 height = 300>
+<img src="https://cdn.discordapp.com/attachments/997199380039868448/1001150743845273710/IMG_0083.png" width = 300 height = 300>
 
 ## Studio: TWO CANZ 
 
