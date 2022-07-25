@@ -5,4 +5,6 @@ The gameplay will be focused on Gardener Toucan, an old toucan living in the tre
 
 
 ## Controls
-Gardener Toucan will be controlled via the WASD keys. The mouse will be used to interact with his garden, such as clicking the plants. The mouse will also be used to interact with the inventory and other characters. Tap on the item in the inventory, and then the item it needs to interact with to use the item. Tap on the character if you want to talk to them. 
+Gardener Toucan will be controlled via the WASD keys. The mouse will be used to interact with his garden, such as clicking the plants. The mouse will also be used to interact with the inventory and other characters. Click on the item in the inventory, and then the item it needs to interact with to use the item. Click on the character if you want to talk to them. 
+
+**All clicks refer to the left-click on the mouse
