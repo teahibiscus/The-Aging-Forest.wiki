@@ -2,5 +2,4 @@
 Gardener Toucan lives in a tree, doing his job of growing plants and produce that the rest of the tree town enjoys. However, he starts to notice his plants are not growing as they used to. In fact, the rest of his neighbors are having similar issues. Can you save the farm before the entire Tree Town falls apart? 
 
 ### Core Player Mechanics: 
-The player will be controlling Gardener Toucan...
-Will grow the garden with collectibles around the map, idk more here
+The player will be controlling Gardener Toucan and will need to click around on different items to collect the materials and tools he needs to grow his garden. Gathering the right materials will allow the plants to grow properly, and the wrong items will make them wilt faster. The player must complete his tasks while properly gardening Gardener Toucan's garden in order to keep it nice and healthy, otherwise, the plants will wilt and Gardener Toucan will get angry and depressed. Completing tasks will also help Gardener Toucan gather the materials he needs to grow certain plants, otherwise those plants will wilt. 
