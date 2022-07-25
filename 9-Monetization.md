@@ -6,4 +6,4 @@
 
 Gardener Toucan will receive Razzberries for completing tasks, which can be used at the market to buy different tools that could help enhance his gardening skills, buy new plants, or materials he needs that he can't find around the map.
 
-![razzberry](https://flyclipart.com/thumb2/download-raspberry-clipart-berries-raspberry-clip-art-fruit-770855.png)
+<img src = "https://flyclipart.com/thumb2/download-raspberry-clipart-berries-raspberry-clip-art-fruit-770855.png" width = 400 height = 300>
