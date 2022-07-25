@@ -1,1 +1,1 @@
-boboobbobonus
+The player may unlock bonus skins for Gardener Toucan
