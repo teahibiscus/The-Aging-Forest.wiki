@@ -11,3 +11,9 @@ Gardener Toucan will receive Razzberries for completing tasks, which can be used
 <img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
 <img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
 <img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
+<img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
+<img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
+<img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
+<img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
+<img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
+<img src = "https://cdn.discordapp.com/attachments/997199380039868448/1001149093776724111/RazzBerry.png" width = 50 height = 50>
