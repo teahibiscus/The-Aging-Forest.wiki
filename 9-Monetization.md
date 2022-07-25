@@ -1,6 +1,6 @@
 ## Monetization
 
-[The Tree of Gardener Toucan] will be a paid game [$2.99]. Gardener Toucan customization may also be bought, such as skins and hats, for an additional cost [$0.99]. 
+[The Tree of Gardener Toucan] will be a paid game [$2.99]. Gardener Toucan customization may also be bought, such as skins and hats, for an additional cost [$0.99]. Any further map expansions will be an additional [$0.99]. 
 
 ## In-game Economy: 
 
