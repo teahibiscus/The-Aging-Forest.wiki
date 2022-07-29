@@ -8,3 +8,5 @@ Nicholas Schmitz - Primary asset artist & coder
 Dana Schafer - Hud artist
 Sritha Sthothrabhashyam - Primary world builder & coder
 
+### Game Goals
+Help Toucan Stan grow 
