@@ -35,13 +35,26 @@ the intro sequence will contain Stan walking around his town and reflecting on h
 The Aging Tree will primarily use a top down perspective while in the game however during special events the game may changed perspective to a more hand drawn style with a camera angle to a more third person perspective.
 
 ### Hud Systems
-The game represents minimalistic HUD with most information be visual and not being directly told to by the player
+The game will have a minimalistic HUD. As a result most information will be told to the player visually or effects that take place.
 
 ### Player Characters
-The only playable character in the game is the one an only Stan the toucan
+The only playable character in the game is the one an only Stan the toucan.
 
 ### Player Metrics
-You can move Stan with the arrow keys forcing him to move in the direction that you desire.
+The player can move by pressing the arrow keys:
+* Up Arrow - Move Up
+* Right Arrow - Move Right
+* Left Arrow - Move Left
+* Down Arrow - Move Down
+The player can also interact with the world by pressing the left mouse button. Some interactions the player can have would be talking to npcs like Green Bean man or planting plants on his farm.
 
 ### Player Inventory
-you can pick up many seed packets such as pineapple seeds, Blueberry seeds, and Eggplant seeds.
+The players inventory allows them to view items that they've collects like their wide variety of seeds like Pineapple seeds, Blueberry Seeds, and Eggplant seeds. The player can equip items by opening the inventory and selecting the seed they'd like to plant. After the player has selected the plant they'd like to plant they now have to plant the seeds on a mossy tile.
+
+### Combat
+Our Game does not contain combat and we don't plan on having it added in later releases.
+
+### State Modifiers
+Some Possible modifiers that can be added in later releases would be fertilizers for your plants. These would speed up the growth or even allow the plant to yield more crops during harvest.
+
+### Scoring/ Progression 
