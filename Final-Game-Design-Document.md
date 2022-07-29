@@ -57,4 +57,22 @@ Our Game does not contain combat and we don't plan on having it added in later r
 ### State Modifiers
 Some Possible modifiers that can be added in later releases would be fertilizers for your plants. These would speed up the growth or even allow the plant to yield more crops during harvest.
 
-### Scoring/ Progression 
+### Progression
+The player can visually see their progression by how well the town is doing and how the wilting leaves are slowly being replaced by lively green ones. The npcs will also gradually change their dialogue to be more positive as the tree gets better. The player can progress by helping the community by donating crops like eggplants or by building people houses.
+
+### Economy
+The player can earn Razzberries by selling plants that the player grew such as Pineapples, Eggplants, and Blueberries. Razzberries can be used to purchase seeds or decorative items like statues or fountains.
+
+### Universal Mechanics
+The player can collect seeds that drop randomly from trees.
+
+### Game Levels/ Areas
+The game includes areas for the farm the forest and the town. The Farm is where Stan resides, it's also the place where you can plant your seeds that you've found. You can find seeds in the forest where they'll randomly appear. The Town is where all the npcs are, some of them will have quests for you.
+
+### NPCS
+The game currently includes 2 npcs
+* Green bean man
+* Turtle guy
+Green bean man can be found in the town right next to his house. When you talk to Green bean man He'll ask you to get 3 eggplants. Turtle guy is also located at the town he currently is a filler npc to make the world feel more lively
+
+### Monetization
